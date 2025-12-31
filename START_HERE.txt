@@ -1,0 +1,137 @@
+# 🚀 ÉTAPES DE DÉMARRAGE RAPIDES
+
+```
+╔═══════════════════════════════════════════════════════════╗
+║           🎯 RiskVaR - Value-at-Risk Prediction          ║
+║                                                           ║
+║  Prédiction du S&P 500 avec LSTM et Quantile Loss       ║
+╚═══════════════════════════════════════════════════════════╝
+```
+
+---
+
+## ⚡ DÉMARRAGE EN 3 ÉTAPES (10 MINUTES)
+
+### 1️⃣ ACTIVER L'ENVIRONNEMENT
+
+```bash
+cd c:\Users\mahdi\Desktop\RiskVar
+venv\Scripts\activate
+```
+
+✅ Vous devriez voir `(venv)` au début de la ligne
+
+---
+
+### 2️⃣ INSTALLER LES DÉPENDANCES
+
+```bash
+pip install -r requirements.txt
+```
+
+✅ Attendre 5-10 minutes... Les packages vont s'installer
+
+---
+
+### 3️⃣ LANCER LE PROJET
+
+```bash
+python main.py --step all
+```
+
+✅ Attendre 30-60 minutes pour l'entraînement...
+
+---
+
+## 📊 QUAND C'EST FINI
+
+Les résultats seront dans : **`reports/`**
+
+```
+Ouvrir avec votre image viewer/navigateur :
+  📊 reports/var95_backtest.png         ← Graphique principal
+  
+Ouvrir avec Excel/Notepad :
+  📄 reports/preds_var95_quantile.csv   ← Données détaillées
+  📈 reports/metrics_var95_quantile.json ← Statistiques
+```
+
+---
+
+## 🎯 INTERPRÉTATION RAPIDE
+
+### ✅ Bon modèle si :
+- **Kupiec Pass** = `true` dans le JSON
+- **Coverage** proche de **5%**
+- Peu de violations rouges sur le graphique
+
+### ❌ Mauvais modèle si :
+- **Kupiec Pass** = `false`
+- **Coverage** >> 5% (trop de violations)
+- Beaucoup de violations rouges
+
+---
+
+## 🔧 SI PROBLÈME...
+
+### "Module not found" (TensorFlow, etc.)
+```bash
+pip install -r requirements.txt --upgrade
+```
+
+### "Data file not found"
+```bash
+python main.py --step preprocessing
+```
+
+### Vérifier l'installation
+```bash
+python health_check.py
+```
+
+---
+
+## 📚 POUR EN SAVOIR PLUS
+
+| Besoin | Fichier |
+|--------|---------|
+| Comprendre le projet | `README.md` |
+| Configuration avancée | `ADVANCED_CONFIG.md` |
+| Installation détaillée | `INSTALLATION.md` |
+| Index complet | `INDEX.md` |
+
+---
+
+## ⏱️ TIMELINE
+
+```
+0:00    Activer l'environnement          ⏱️ 10 sec
+0:01    Installer dépendances           ⏱️ 5-10 min
+0:11    Lancer le pipeline              ⏱️ 30-60 min
+1:11    Résultats disponibles           ✅ PRÊT!
+```
+
+---
+
+## 🎓 CONCEPTS CLÉS
+
+- **VaR 95%** = Perte max avec 95% de confiance
+- **LSTM** = Réseau de neurones pour séries temporelles
+- **Pinball Loss** = Fonction pour prédire quantiles
+- **Kupiec Test** = Validation du modèle VaR
+
+---
+
+## ✨ VOUS ÊTES PRÊT!
+
+```bash
+python main.py --step all
+```
+
+**À bientôt! 🚀**
+
+---
+
+*Première exécution estimée : 45 minutes*  
+*Exécutions suivantes : 30 minutes*  
+*GPU disponible? : 10-15 minutes*
